@@ -67,14 +67,15 @@ export default function Hero() {
           </div>
 
           <Reveal delay={60}>
-            <div className="mx-auto w-40 shrink-0 overflow-hidden rounded-lg border border-zinc-800 bg-zinc-900 sm:w-48 lg:mx-0 lg:w-56">
+            <div className="relative mx-auto w-44 shrink-0 sm:w-52 lg:mx-0 lg:w-64">
+              <div className="absolute inset-x-0 top-4 -z-10 mx-auto h-40 w-40 rounded-full bg-emerald-400/10 blur-3xl" />
               <Image
-                src="/profile/azizu.jpg"
+                src="/profile/azizu.png"
                 alt="Azizu Ahmad Rozaki"
-                width={700}
-                height={889}
+                width={437}
+                height={519}
                 priority
-                className="h-full w-full object-cover"
+                className="h-auto w-full object-contain"
               />
             </div>
           </Reveal>
