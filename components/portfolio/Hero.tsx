@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowRight, FileText } from "lucide-react";
 import Reveal from "./Reveal";
 
@@ -14,52 +15,70 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-x-0 top-0 h-full [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_60%,transparent_100%)]" />
 
       <div className="relative">
-        <Reveal>
-          <span className="inline-flex items-center rounded border border-zinc-800 bg-zinc-900 px-3 py-1 font-mono text-xs text-emerald-400">
-            [ DATA ANALYST × AI PRACTITIONER ]
-          </span>
-        </Reveal>
+        <div className="flex flex-col-reverse gap-8 lg:flex-row lg:items-start lg:justify-between lg:gap-12">
+          <div className="min-w-0">
+            <Reveal>
+              <span className="inline-flex items-center rounded border border-zinc-800 bg-zinc-900 px-3 py-1 font-mono text-xs text-emerald-400">
+                [ DATA ANALYST × AI PRACTITIONER ]
+              </span>
+            </Reveal>
 
-        <Reveal delay={80}>
-          <h1 className="mt-6 max-w-3xl text-4xl font-semibold tracking-tight text-zinc-100 sm:text-5xl lg:text-6xl">
-            Azizu Ahmad Rozaki
-          </h1>
-        </Reveal>
+            <Reveal delay={80}>
+              <h1 className="mt-6 max-w-3xl text-4xl font-semibold tracking-tight text-zinc-100 sm:text-5xl lg:text-6xl">
+                Azizu Ahmad Rozaki
+              </h1>
+            </Reveal>
 
-        <Reveal delay={140}>
-          <p className="mt-6 max-w-2xl text-base text-zinc-400 sm:text-lg">
-            Data Analyst with 1+ years of experience building BI dashboards,
-            automating reporting workflows, and driving data-informed
-            decisions across multi-entity operations serving 20,000+ users.
-            Published IEEE researcher (99% model accuracy) with hands-on
-            expertise in Python, SQL, Power BI, and Tableau.
-          </p>
-        </Reveal>
+            <Reveal delay={140}>
+              <p className="mt-6 max-w-2xl text-base text-zinc-400 sm:text-lg">
+                Data Analyst with 1+ years of experience building BI
+                dashboards, automating reporting workflows, and driving
+                data-informed decisions across multi-entity operations
+                serving 20,000+ users. Published IEEE researcher (99% model
+                accuracy) with hands-on expertise in Python, SQL, Power BI,
+                and Tableau.
+              </p>
+            </Reveal>
 
-        <Reveal delay={170}>
-          <p className="mt-3 font-mono text-xs text-zinc-500">
-            Semarang, Indonesia — Open to Relocate / Remote
-          </p>
-        </Reveal>
+            <Reveal delay={170}>
+              <p className="mt-3 font-mono text-xs text-zinc-500">
+                Semarang, Indonesia — Open to Relocate / Remote
+              </p>
+            </Reveal>
 
-        <Reveal delay={200}>
-          <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href="#simulator"
-              className="inline-flex items-center gap-2 rounded bg-emerald-400 px-4 py-2.5 text-sm font-medium text-zinc-950 transition-colors hover:bg-emerald-300"
-            >
-              Test Interactive Sandbox
-              <ArrowRight size={15} />
-            </a>
-            <a
-              href="#case-studies"
-              className="inline-flex items-center gap-2 rounded border border-zinc-700 px-4 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-zinc-500 hover:text-zinc-50"
-            >
-              <FileText size={15} />
-              View Case Studies
-            </a>
+            <Reveal delay={200}>
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <a
+                  href="#simulator"
+                  className="inline-flex items-center gap-2 rounded bg-emerald-400 px-4 py-2.5 text-sm font-medium text-zinc-950 transition-colors hover:bg-emerald-300"
+                >
+                  Test Interactive Sandbox
+                  <ArrowRight size={15} />
+                </a>
+                <a
+                  href="#case-studies"
+                  className="inline-flex items-center gap-2 rounded border border-zinc-700 px-4 py-2.5 text-sm font-medium text-zinc-200 transition-colors hover:border-zinc-500 hover:text-zinc-50"
+                >
+                  <FileText size={15} />
+                  View Case Studies
+                </a>
+              </div>
+            </Reveal>
           </div>
-        </Reveal>
+
+          <Reveal delay={60}>
+            <div className="mx-auto w-40 shrink-0 overflow-hidden rounded-lg border border-zinc-800 bg-zinc-900 sm:w-48 lg:mx-0 lg:w-56">
+              <Image
+                src="/profile/azizu.jpg"
+                alt="Azizu Ahmad Rozaki"
+                width={700}
+                height={889}
+                priority
+                className="h-full w-full object-cover"
+              />
+            </div>
+          </Reveal>
+        </div>
 
         <Reveal delay={260}>
           <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded border border-zinc-800 bg-zinc-800 lg:grid-cols-4">
