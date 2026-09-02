@@ -14,7 +14,7 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
 });
 
-const siteUrl = "https://your-domain.com"; // TODO: replace with this site's actual production domain
+const siteUrl = "https://www.azizuahmad.my.id";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

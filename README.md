@@ -2,7 +2,7 @@
 
 Single-page portfolio site built with Next.js and Tailwind CSS. It covers my background as a Data Analyst / AI Practitioner: an interactive model simulator, case studies from work and personal projects, technical stack, certificates, publications, and contact info.
 
-Live site: _add your deployed URL here once published_
+Live site: [azizuahmad.my.id](https://www.azizuahmad.my.id)
 
 ## Stack
 
