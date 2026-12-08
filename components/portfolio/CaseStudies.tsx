@@ -30,7 +30,7 @@ const CASE_STUDIES: CaseStudy[] = [
       "100% status accuracy vs. hand-labeled answer key (2 bank accounts)",
       "84 rows + balancing in ~0.13s vs. ~66 min manually; Rp0 left unexplained",
     ],
-    note: "Private repository — ReWork Academy AI Engineering team final project",
+    note: "Private repository — AI Engineering team project",
     image: "/case-studies/lokarecon.svg",
     imageAlt:
       "LokaRecon pipeline — Cash Report, bank statement and receipts flow into a rule-based matching engine with four statuses and balancing",
