@@ -20,6 +20,22 @@ type CaseStudy = {
 
 const CASE_STUDIES: CaseStudy[] = [
   {
+    tag: "[AI-AUTOMATION / FINANCE-OPS]",
+    title: "LokaRecon — AI Bank Reconciliation Assistant",
+    problem:
+      "Finance staff reconciled Cash Reports against scanned bank statements and transfer-receipt photos by hand — ~47 seconds per row, with balance gaps left unexplained.",
+    stack: ["FastAPI", "Gemini", "Pandas", "RapidFuzz", "React", "Pytest"],
+    impact: [
+      "Led the rule-based matching & balancing engine — top committer on the team",
+      "100% status accuracy vs. hand-labeled answer key (2 bank accounts)",
+      "84 rows + balancing in ~0.13s vs. ~66 min manually; Rp0 left unexplained",
+    ],
+    note: "Private repository — ReWork Academy AI Engineering team final project",
+    image: "/case-studies/lokarecon.svg",
+    imageAlt:
+      "LokaRecon pipeline — Cash Report, bank statement and receipts flow into a rule-based matching engine with four statuses and balancing",
+  },
+  {
     tag: "[CREDIT-RISK / BI]",
     title: "Collection Scoring Dashboard",
     problem:
